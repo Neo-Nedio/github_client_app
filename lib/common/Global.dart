@@ -4,10 +4,10 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../dio/dio.dart';
 import '../models/cacheConfig.dart';
 import '../models/profile.dart';
-import 'git.dart';
-import 'net_cache.dart';
+import '../dio/Cache.dart';
 
 const _themes = <MaterialColor>[
   Colors.blue,
