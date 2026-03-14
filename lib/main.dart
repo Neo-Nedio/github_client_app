@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
+import 'common/Global.dart';
+
 void main() {
-  runApp(const MyApp());
+  Global.init().then((e) => runApp(MyApp()));
 }
 
 class MyApp extends StatelessWidget {
