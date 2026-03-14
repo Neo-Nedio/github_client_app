@@ -33,6 +33,7 @@ class Global {
   static Future init() async {
     WidgetsFlutterBinding.ensureInitialized();
     _prefs = await SharedPreferences.getInstance();
+    //用户头像，主题等也从中取出
     var _profile = _prefs.getString("profile");
     if (_profile != null) {
       try {

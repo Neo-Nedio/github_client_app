@@ -5,7 +5,7 @@ import 'ProfileChangeNotifier.dart';
 
 class ThemeModel extends ProfileChangeNotifier {
   // 获取当前主题，如果为设置主题，则默认使用蓝色主题
-  ColorSwatch get theme {
+  MaterialColor get theme {
     final idx = profile.theme.toInt(); // 取出保存的索引
     if (idx < 0 || idx >= Global.themes.length) {
       return Colors.blue; // 索引无效时返回默认
@@ -14,7 +14,7 @@ class ThemeModel extends ProfileChangeNotifier {
   }
 
   // 主题改变后，通知其依赖项，新主题会立即生效
-  set theme(ColorSwatch color) {
+  set theme(MaterialColor color) {
     if (color != theme) { // 如果主题真的变化了
       final i = Global.themes.indexWhere((e) => e == color);
       profile.theme = i >= 0 ? i : 0; // 保存索引
